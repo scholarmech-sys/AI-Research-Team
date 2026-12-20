@@ -1,10 +1,11 @@
+
 from crewai import LLM
 
 
 def get_groq_llm(api_key):
 
     llm = LLM(
-        model="openai/gpt-oss-120b",
+        model="openai/openai/gpt-oss-120b",
 
         custom_openai=True,
 
